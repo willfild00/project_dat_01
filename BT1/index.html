@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAME COFFEE - Coffee & Chill</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="#home" class="logo">NAME <span>COFFEE</span></a>
+
+            <nav class="navbar" id="navbar">
+                <a href="#home">Trang chủ</a>
+                <a href="#about">Giới thiệu</a>
+                <a href="#menu">Thực đơn</a>
+                <a href="#booking">Đặt bàn</a>
+                <a href="#contact">Liên hệ</a>
+            </nav>
+
+            <a href="#menu" class="header-btn">Đặt món ngay</a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Mở menu">☰</button>
+        </div>
+    </header>
+
+    <!-- BANNER -->
+    <section class="banner" id="home">
+        <div class="banner-overlay"></div>
+
+        <div class="banner-content">
+            <p class="banner-subtitle">WELCOME TO NAME COFFEE</p>
+
+            <h1>
+                Hương vị cà phê<br>
+                <span>Đánh thức cảm xúc</span>
+            </h1>
+
+            <p class="banner-description">
+                Không chỉ là cà phê, mà còn là nơi tận hưởng
+                những khoảnh khắc bình yên và tuyệt vời.
+            </p>
+
+            <a href="#menu" class="primary-btn">KHÁM PHÁ MENU</a>
+        </div>
+    </section>
+
+    <!-- GIỚI THIỆU -->
+    <section class="about section-padding" id="about">
+        <div class="container about-content">
+
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900"
+                    alt="Không gian quán cà phê">
+            </div>
+
+            <div class="about-text">
+                <p class="section-subtitle">ABOUT US</p>
+
+                <h2>Không gian dành cho những tâm hồn yêu cà phê</h2>
+
+                <p>
+                    NAME COFFEE mang đến một không gian ấm cúng,
+                    sang trọng cùng những thức uống được pha chế
+                    bằng sự tận tâm.
+                </p>
+
+                <p>
+                    Hãy để mỗi tách cà phê trở thành một trải nghiệm
+                    đáng nhớ trong ngày của bạn.
+                </p>
+
+                <a href="#booking" class="primary-btn">ĐẶT BÀN NGAY</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ĐẶT BÀN -->
+    <section class="booking section-padding" id="booking">
+        <div class="container booking-container">
+
+            <div class="booking-heading">
+                <p class="section-subtitle">RESERVATION</p>
+                <h2>Đặt bàn tại NAME COFFEE</h2>
+                <p>
+                    Hãy đặt chỗ trước để chúng tôi chuẩn bị
+                    không gian tốt nhất dành cho bạn.
+                </p>
+            </div>
+
+            <form class="booking-form" id="bookingForm">
+
+                <div class="form-group">
+                    <label for="customerName">Họ và tên</label>
+                    <input type="text" id="customerName"
+                        placeholder="Nhập họ và tên" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Số điện thoại</label>
+                    <input type="tel" id="phone"
+                        placeholder="Nhập số điện thoại"
+                        pattern="[0-9+\s-]{9,15}" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingDate">Ngày đặt</label>
+                    <input type="date" id="bookingDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingTime">Giờ đặt</label>
+                    <input type="time" id="bookingTime" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="guestNumber">Số lượng khách</label>
+                    <select id="guestNumber" required>
+                        <option value="">Chọn số khách</option>
+                        <option value="1">1 người</option>
+                        <option value="2">2 người</option>
+                        <option value="3">3 người</option>
+                        <option value="4">4 người</option>
+                        <option value="5">5 người</option>
+                        <option value="6">6 người</option>
+                        <option value="7">7 người</option>
+                        <option value="8">8 người</option>
+                        <option value="9">9 người</option>
+                        <option value="10">10 người</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingNote">Ghi chú</label>
+                    <input type="text" id="bookingNote"
+                        placeholder="Yêu cầu thêm (nếu có)">
+                </div>
+
+                <button type="submit" class="primary-btn booking-btn">
+                    XÁC NHẬN ĐẶT BÀN
+                </button>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- MENU SẢN PHẨM -->
+    <section class="menu section-padding" id="menu">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="section-subtitle">OUR MENU</p>
+                <h2>Thức uống nổi bật</h2>
+                <p>
+                    Khám phá những hương vị đặc biệt
+                    tại NAME COFFEE.
+                </p>
+            </div>
+
+            <div class="product-list">
+
+                <!-- SẢN PHẨM 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+                            alt="Cà phê sữa đá">
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Cà phê sữa đá</h3>
+                        <p class="product-description">
+                            Hương vị cà phê Việt Nam đậm đà.
+                        </p>
+                        <p class="price">30.000đ</p>
+
+                        <div class="product-action">
+                            <div class="quantity">
+                                <button class="minus">-</button>
+                                <input type="number" value="1" min="1"
+                                    class="quantity-input">
+                                <button class="plus">+</button>
+                            </div>
+
+                            <button class="order-btn"
+                                data-name="Cà phê sữa đá" data-price="30000">
+                                Đặt món
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SẢN PHẨM 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=600"
+                            alt="Matcha Latte">
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Matcha Latte</h3>
+                        <p class="product-description">
+                            Trà xanh Nhật Bản hòa quyện sữa tươi.
+                        </p>
+                        <p class="price">45.000đ</p>
+
+                        <div class="product-action">
+                            <div class="quantity">
+                                <button class="minus">-</button>
+                                <input type="number" value="1" min="1"
+                                    class="quantity-input">
+                                <button class="plus">+</button>
+                            </div>
+
+                            <button class="order-btn"
+                                data-name="Matcha Latte" data-price="45000">
+                                Đặt món
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SẢN PHẨM 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1461988625982-7e46a099bf4f?w=600"
+                            alt="Cappuccino">
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Cappuccino</h3>
+                        <p class="product-description">
+                            Cà phê espresso kết hợp lớp bọt sữa mịn.
+                        </p>
+                        <p class="price">40.000đ</p>
+
+                        <div class="product-action">
+                            <div class="quantity">
+                                <button class="minus">-</button>
+                                <input type="number" value="1" min="1"
+                                    class="quantity-input">
+                                <button class="plus">+</button>
+                            </div>
+
+                            <button class="order-btn"
+                                data-name="Cappuccino" data-price="40000">
+                                Đặt món
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SẢN PHẨM 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600"
+                            alt="Chocolate đá">
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Chocolate đá</h3>
+                        <p class="product-description">
+                            Vị chocolate ngọt ngào và béo nhẹ.
+                        </p>
+                        <p class="price">40.000đ</p>
+
+                        <div class="product-action">
+                            <div class="quantity">
+                                <button class="minus">-</button>
+                                <input type="number" value="1" min="1"
+                                    class="quantity-input">
+                                <button class="plus">+</button>
+                            </div>
+
+                            <button class="order-btn"
+                                data-name="Chocolate đá" data-price="40000">
+                                Đặt món
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- GIỎ HÀNG -->
+            <div class="cart">
+                <h2>Giỏ hàng của bạn</h2>
+
+                <div id="cartItems">
+                    <p class="empty-cart">Chưa có sản phẩm nào.</p>
+                </div>
+
+                <div class="cart-total">
+                    Tổng tiền:
+                    <span id="cartTotal">0đ</span>
+                </div>
+
+                <button class="primary-btn" id="checkoutBtn">
+                    XÁC NHẬN ĐẶT MÓN
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- KHÔNG GIAN ÂM NHẠC -->
+    <section class="music section-padding" id="music">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="section-subtitle">MUSIC CORNER</p>
+                <h2>Âm nhạc và cà phê</h2>
+                <p>
+                    Thư giãn cùng những giai điệu nhẹ nhàng
+                    trong không gian của NAME COFFEE.
+                </p>
+            </div>
+
+            <div class="music-frame">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/PvmimTebyl0?si=hsEPnDi9vBHFzdz_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BẢN ĐỒ -->
+    <section class="location section-padding" id="contact">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="section-subtitle">OUR LOCATION</p>
+                <h2>Ghé thăm NAME COFFEE</h2>
+                <p>
+                    Chúng tôi luôn sẵn sàng chào đón bạn.
+                </p>
+            </div>
+
+            <div class="map-frame">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d979.5424020221511!2d106.8001113321747!3d10.874701198147271!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1svi!2s!4v1798821708681!5m2!1svi!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+
+            <div class="contact-info">
+                <p><strong>Địa chỉ:</strong> Đông Hòa, Hồ Chí Minh</p>
+                <p><strong>Hotline:</strong> 0123 456 789</p>
+                <p><strong>Thời gian:</strong> 07:00 - 22:00</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <h2>NAME <span>COFFEE</span></h2>
+                <p>Nơi hương vị cà phê kết nối cảm xúc.</p>
+            </div>
+
+            <div>
+                <h3>Liên kết</h3>
+                <a href="#home">Trang chủ</a>
+                <a href="#menu">Thực đơn</a>
+                <a href="#booking">Đặt bàn</a>
+            </div>
+
+            <div>
+                <h3>Liên hệ</h3>
+                <p>Hotline: 0123 456 789</p>
+                <p>Email: namecoffee@gmail.com</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2027 NAME COFFEE. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

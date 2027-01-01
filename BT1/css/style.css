@@ -1,0 +1,740 @@
+
+/* ==============================
+   1. CÀI ĐẶT CHUNG
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #35251e;
+    background-color: #fffdf9;
+    line-height: 1.6;
+}
+
+:root {
+    --brown: #35251e;
+    --brown-light: #604332;
+    --gold: #c9a46a;
+    --cream: #f5eee5;
+    --white: #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-padding {
+    padding: 85px 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* ==============================
+   2. HEADER
+================================= */
+
+.header {
+    width: 100%;
+    height: 80px;
+    background: var(--brown);
+    color: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+}
+
+.header-content {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo span,
+.footer span {
+    color: var(--gold);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar a {
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--gold);
+}
+
+.header-btn {
+    background: var(--gold);
+    color: var(--brown);
+    padding: 11px 20px;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.header-btn:hover {
+    background: var(--white);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 27px;
+}
+
+/* ==============================
+   3. BANNER
+================================= */
+
+.banner {
+    min-height: 620px;
+    background-image: url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1800");
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(30, 18, 12, 0.85),
+        rgba(30, 18, 12, 0.25)
+    );
+}
+
+.banner-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.banner-subtitle {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.banner-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.banner-content h1 span {
+    color: var(--gold);
+}
+
+.banner-description {
+    max-width: 520px;
+    font-size: 16px;
+    color: #eee5dc;
+    margin-bottom: 35px;
+}
+
+.primary-btn {
+    display: inline-block;
+    border: none;
+    background: var(--gold);
+    color: var(--brown);
+    padding: 14px 28px;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    border-radius: 3px;
+}
+
+.primary-btn:hover {
+    background: var(--brown);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* ==============================
+   4. GIỚI THIỆU
+================================= */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.section-subtitle {
+    color: #b38b50;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.about-text h2,
+.section-heading h2,
+.booking-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    color: var(--brown);
+}
+
+.about-text p:not(.section-subtitle) {
+    color: #786b62;
+    margin-bottom: 17px;
+}
+
+.about-text .primary-btn {
+    margin-top: 15px;
+}
+
+/* ==============================
+   5. ĐẶT BÀN
+================================= */
+
+.booking {
+    background: var(--cream);
+}
+
+.booking-container {
+    max-width: 850px;
+}
+
+.booking-heading,
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.booking-heading > p:last-child,
+.section-heading > p:last-child {
+    color: #81736a;
+}
+
+.booking-form {
+    background: white;
+    padding: 40px;
+    border-radius: 6px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    box-shadow: 0 5px 30px rgba(53, 37, 30, 0.06);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ded6ce;
+    outline: none;
+    border-radius: 3px;
+    background: white;
+    color: var(--brown);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--gold);
+}
+
+.booking-btn {
+    grid-column: 1 / -1;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* ==============================
+   6. MENU SẢN PHẨM
+================================= */
+
+.menu {
+    background: #fffdf9;
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border: 1px solid #eee8e0;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(53, 37, 30, 0.12);
+}
+
+.product-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.08);
+}
+
+.product-info {
+    padding: 20px 15px;
+}
+
+.product-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+.product-description {
+    font-size: 13px;
+    color: #92867c;
+    min-height: 42px;
+}
+
+.price {
+    font-weight: 700;
+    font-size: 18px;
+    color: #a8793c;
+    margin: 12px 0;
+}
+
+.product-action {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd3c8;
+    border-radius: 3px;
+    height: 35px;
+}
+
+.quantity button {
+    width: 27px;
+    height: 100%;
+    border: none;
+    background: var(--cream);
+    color: var(--brown);
+    font-size: 17px;
+}
+
+.quantity-input {
+    width: 30px;
+    border: none;
+    outline: none;
+    text-align: center;
+    color: var(--brown);
+    background: white;
+    -moz-appearance: textfield;
+}
+
+.quantity-input::-webkit-inner-spin-button,
+.quantity-input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+}
+
+.order-btn {
+    background: var(--brown);
+    color: white;
+    border: none;
+    padding: 9px 12px;
+    border-radius: 3px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.order-btn:hover {
+    background: var(--gold);
+    color: var(--brown);
+}
+
+/* ==============================
+   7. GIỎ HÀNG
+================================= */
+
+.cart {
+    margin-top: 60px;
+    padding: 30px;
+    background: var(--cream);
+    border-radius: 5px;
+}
+
+.cart h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #ded4c8;
+    gap: 15px;
+}
+
+.cart-item button {
+    background: transparent;
+    border: none;
+    color: #a64b3c;
+    font-size: 13px;
+}
+
+.empty-cart {
+    color: #81736a;
+    padding: 10px 0;
+}
+
+.cart-total {
+    text-align: right;
+    margin: 25px 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.cart-total span {
+    color: #a8793c;
+}
+
+#checkoutBtn {
+    float: right;
+}
+
+.cart::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* ==============================
+   8. ÂM NHẠC
+================================= */
+
+.music {
+    background: var(--cream);
+}
+
+.music-frame {
+    max-width: 850px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.music-frame iframe {
+    display: block;
+    width: 100%;
+    height: 450px;
+    border: none;
+}
+
+/* ==============================
+   9. BẢN ĐỒ VÀ LIÊN HỆ
+================================= */
+
+.map-frame {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.map-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.contact-info {
+    margin-top: 25px;
+    color: #786b62;
+    line-height: 2;
+}
+
+/* ==============================
+   10. FOOTER
+================================= */
+
+.footer {
+    background: var(--brown);
+    color: white;
+    padding: 55px 0 0;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 40px;
+}
+
+.footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.footer h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.footer p,
+.footer a {
+    display: block;
+    color: #d4c6bb;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.footer a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding: 18px;
+    text-align: center;
+    color: #bcae9f;
+    font-size: 13px;
+}
+
+/* ==============================
+   11. RESPONSIVE
+================================= */
+
+@media (max-width: 992px) {
+
+    .product-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .banner-content h1 {
+        font-size: 50px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        height: 70px;
+    }
+
+    .header-btn {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--brown);
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    .banner {
+        min-height: 520px;
+    }
+
+    .banner-content h1 {
+        font-size: 40px;
+    }
+
+    .banner-description {
+        font-size: 14px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .about-text h2,
+    .section-heading h2,
+    .booking-heading h2 {
+        font-size: 29px;
+    }
+
+    .booking-form {
+        grid-template-columns: 1fr;
+        padding: 25px;
+    }
+
+    .product-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .product-image {
+        height: 180px;
+    }
+
+    .product-info {
+        padding: 13px 10px;
+    }
+
+    .product-info h3 {
+        font-size: 17px;
+    }
+
+    .product-action {
+        flex-wrap: wrap;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .music-frame iframe {
+        height: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .banner-content h1 {
+        font-size: 33px;
+    }
+
+    .banner-subtitle {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .product-list {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 230px;
+    }
+
+    .cart {
+        padding: 20px 15px;
+    }
+
+    .cart-item {
+        font-size: 13px;
+    }
+
+    .music-frame iframe {
+        height: 230px;
+    }
+
+    .map-frame {
+        height: 300px;
+    }
+}
